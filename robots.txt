@@ -1,0 +1,2 @@
+User-agent: Googlebot-Image
+Disallow: /digital-collection/objects/coll004kabul_afghan_dog.jpg
