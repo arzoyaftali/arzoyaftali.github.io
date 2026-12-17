@@ -6,4 +6,5 @@ Disallow: /digital-collection/objects/coll016kabul_city_view.jpg
 Disallow: /digital-collection/objects/coll017mazarcity.jpg
 Disallow: /digital-collection/objects/coll018mazarhotel.jpg
 Disallow: /digital-collection/objects/coll019mazarairport.jpg
-Disallow: /digital-collection/ojbects/coll020mazarmountains.jpg
+Disallow: /digital-collection/objects/coll020mazarmountains.jpg
+Disallow: /digital-collection/objects/coll021mazarlandscape.jpg
