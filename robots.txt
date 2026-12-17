@@ -1,4 +1,7 @@
 User-agent: Googlebot-Image
 Disallow: /digital-collection/objects/coll004kabul_afghan_dog.jpg
+Disallow: /digital-collection/objects/coll013kabul_outdoor.jpg
 Disallow: /digital-collection/objects/coll016kabul_city_view.jpg
 Disallow: /digital-collection/objects/coll017mazarcity.jpg
+Disallow: /digital-collection/ojbects/coll018mazarhotel.jpg
+Disallow: /digital-collection/ojbects/coll019mazarairport.jpg
