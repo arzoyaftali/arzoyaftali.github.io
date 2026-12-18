@@ -1,6 +1,10 @@
 User-agent: Googlebot-Image
 Disallow: /digital-collection/ojbects/coll003balkh_green_mosque.jpg
 Disallow: /digital-collection/objects/coll004kabul_afghan_dog.jpg
+Disallow: /digital-collection/objects/coll005kabul_building_by_king_abdul_rahman_interior.jpg
+Disallow: /digital-collection/objects/coll05.5kabul_building_by_king_abdul_rahman.jpg
+Disallow: /digital-collection/objects/coll006kabul_arg_presidential_palace_ceiling.jpg
+Disallow: /digital-collection/objects/coll007kabul_bagh_e_babur.jpg
 Disallow: /digital-collection/objects/coll013kabul_outdoor.jpg
 Disallow: /digital-collection/objects/coll016kabul_city_view.jpg
 Disallow: /digital-collection/objects/coll017mazarcity.jpg
